@@ -1,0 +1,18 @@
+<h2>Recent Posts</h2>
+{{#if posts.length}}
+    {{#each posts}}
+        <div style="border-bottom: 1px solid #ddd; padding: 15px 0;">
+            <h3>{{this.title}}</h3>
+            <p>{{this.content}}</p>
+            {{#if this.imageUrl}}
+                <img src="{{this.imageUrl}}" alt="Post Image" style="max-width: 100%; height: auto; border-radius: 4px; margin-top: 10px;">
+            {{/if}}
+        </div>
+    {{/each}}
+{{else}}
+    <p>No posts available yet. Create one via Postman to see it here!</p>
+{{/if}}
+
+<div style="margin-top: 20px;">
+    <p><em>Use ?page=1&limit=5 in the URL to test pagination.</em></p>
+</div>

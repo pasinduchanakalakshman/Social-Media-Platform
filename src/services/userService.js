@@ -1,8 +1,8 @@
 // A hardcoded array of users for the lab environment.
 
 const users = [
-    { id: 1, username: 'admin', password: 'password123' },
-    { id: 2, username: 'testuser', password: 'mypassword' }
+    { id: 1, username: 'Chanaka', password: 'password1234' },
+    { id: 2, username: 'testuser', password: 'mypasswordtset' }
 ];
 
 export const authenticateUser = (username, password) => {
